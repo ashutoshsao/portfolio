@@ -21,11 +21,11 @@ export default function Home() {
             <Signature width={92} />
           </Link>
           <nav aria-label="Main navigation" className="order-last col-span-3 flex flex-wrap items-center gap-x-5 text-[14px] sm:order-none sm:col-span-1 sm:justify-end sm:gap-x-6">
-            <a href="#work" className="inline-flex min-h-11 items-center font-medium text-[var(--ink)] hover:text-[var(--accent)]">
-              Projects
-            </a>
             <a href="#experience" className="inline-flex min-h-11 items-center font-medium text-[var(--ink)] hover:text-[var(--accent)]">
               Experience
+            </a>
+            <a href="#work" className="inline-flex min-h-11 items-center font-medium text-[var(--ink)] hover:text-[var(--accent)]">
+              Work
             </a>
             <a href="#contact" className="inline-flex min-h-11 items-center font-medium text-[var(--ink)] hover:text-[var(--accent)]">
               Contact
@@ -71,11 +71,7 @@ export default function Home() {
         </section>
       </div>
 
-      <Section index="01" label="Work">
-        <WorkList featured={projects} more={moreProjects} />
-      </Section>
-
-      <Section index="02" label="Experience">
+      <Section index="01" label="Experience">
         <div className="grid gap-9">
           {experience.map((item) => (
             <article key={item.org} className="grid gap-2.5" data-reveal>
@@ -107,6 +103,10 @@ export default function Home() {
             </article>
           ))}
         </div>
+      </Section>
+
+      <Section index="02" label="Work">
+        <WorkList featured={projects} more={moreProjects} />
       </Section>
 
       <Section index="03" label="Recognition">

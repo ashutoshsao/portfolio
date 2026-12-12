@@ -5,8 +5,8 @@ import { site } from '@/data/site'
 
 const map: { label: string; href: string; external?: boolean }[] = [
   { label: 'Home', href: '/' },
-  { label: 'Work', href: '/#work' },
   { label: 'Experience', href: '/#experience' },
+  { label: 'Work', href: '/#work' },
   { label: 'Recognition', href: '/#recognition' },
   { label: 'GitHub activity', href: '/#activity' },
   { label: 'Status', href: '/status' },
