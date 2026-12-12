@@ -5,6 +5,7 @@ const logos: Record<string, string> = {
   Nebula: '/logos/nebula.svg',
   Ardin: '/logos/ardin.svg',
   Proxy: '/logos/proxy.svg',
+  Mercor: '/logos/mercor.com.png',
   'Super30 - 100xSchool': '/logos/100xschool.in.png',
   'Palisadoes Foundation': '/logos/palisadoes.org.png',
   'Superteam SuperDevs': '/logos/superteam.fun.png',
