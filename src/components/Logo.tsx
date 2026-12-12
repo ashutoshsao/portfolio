@@ -6,7 +6,6 @@ const logos: Record<string, string> = {
   Ardin: '/logos/ardin.svg',
   Proxy: '/logos/proxy.svg',
   Mercor: '/logos/mercor.com.png',
-  'Super30 - 100xSchool': '/logos/100xschool.in.png',
   'Palisadoes Foundation': '/logos/palisadoes.org.png',
   'Superteam SuperDevs': '/logos/superteam.fun.png',
   'Superteam Earn prize': '/logos/superteam.fun.png',

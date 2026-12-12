@@ -121,6 +121,7 @@ export const experience: Experience[] = [
     period: 'Oct 2026 - present',
     description:
       'I design software engineering tasks for AI models, write reference solutions, and explain each step. I also write prompts and reference answers for images where vision-language models misidentify objects.',
+    link: { label: 'mercor.com', href: 'https://www.mercor.com/' },
   },
   {
     org: 'Stealth Startup',
@@ -128,14 +129,6 @@ export const experience: Experience[] = [
     period: 'Sep 2026 - Nov 2026',
     description:
       'I shipped 16 fixes for a live video consultation app built with React Native, Firebase, and VideoSDK. I fixed a leak that created about 1,800 native streams per 15-minute call, reducing it to one per track. I moved billing to the server so users pay only for connected time.',
-  },
-  {
-    org: 'Super30 - 100xSchool',
-    role: 'resident',
-    period: 'May 2026 - present',
-    description:
-      'A selective, full-time post-grad engineering residency in Noida - Nebula and Orin both shipped from here to production Kubernetes, on weekly deadlines with peer code review and system-design critique.',
-    link: { label: '100xschool', href: 'https://100xschool.in/post-grad' },
   },
   {
     org: 'Palisadoes Foundation',
